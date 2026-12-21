@@ -1,0 +1,8 @@
+{
+  "name": "claude-fantasy-gm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The decision engine, prompts and season report from a fantasy football team run by Claude",
+  "scripts": { "test": "node --test", "lineup": "node engine/gm.js lineup", "waivers": "node engine/gm.js waivers" },
+  "engines": { "node": ">=18" }
+}

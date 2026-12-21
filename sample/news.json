@@ -1,0 +1,24 @@
+{
+ "week": 6,
+ "items": [
+  {
+   "id": 5,
+   "name": "Sample WR Two",
+   "week_factor": 0.6,
+   "ros_factor": 0.95,
+   "note": "Two missed practices, limited Friday",
+   "source": "https://example.com/injury-report",
+   "as_of": "2026-10-16"
+  },
+  {
+   "id": 15,
+   "name": "Sample FA RB One",
+   "week_factor": 1,
+   "ros_factor": 1,
+   "avoid": true,
+   "note": "Starter returns next week; one-week mirage",
+   "source": "https://example.com/depth-chart",
+   "as_of": "2026-10-16"
+  }
+ ]
+}

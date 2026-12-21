@@ -1,0 +1,42 @@
+{
+  "_comment": "Rules the human sets. Player IDs here belong to the fictional sample league.",
+  "protected": [
+    {
+      "id": 2,
+      "name": "Sample RB One"
+    }
+  ],
+  "injury_week_factor": {
+    "ACTIVE": 1,
+    "QUESTIONABLE": 0.85,
+    "DOUBTFUL": 0.25,
+    "OUT": 0,
+    "INJURY_RESERVE": 0,
+    "SUSPENSION": 0
+  },
+  "injury_ros_factor": {
+    "ACTIVE": 1,
+    "QUESTIONABLE": 0.97,
+    "DOUBTFUL": 0.9,
+    "OUT": 0.7,
+    "INJURY_RESERVE": 0.4,
+    "SUSPENSION": 0.6
+  },
+  "replacement_rank": {
+    "QB": 2,
+    "RB": 5,
+    "WR": 5,
+    "TE": 2
+  },
+  "claim_margin": 12,
+  "start_weight": 3,
+  "max_claims": 3,
+  "stream": {
+    "DST": true,
+    "K": true
+  },
+  "stream_margin": 2,
+  "trades": "propose_only",
+  "handcuffs": {},
+  "handcuff_value": 60
+}
