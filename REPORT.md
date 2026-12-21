@@ -33,7 +33,7 @@ Written December 21, 2026, during the Week 15 semifinal. Opponents are unnamed. 
 
 In order: Christian McCaffrey, De'Von Achane, Rashee Rice, Garrett Wilson, Jadarian Price, Tee Higgins, DJ Moore, Jonathon Brooks, Matthew Stafford, George Kittle, Broncos D/ST, Cameron Dicker, Baker Mayfield, KC Concepcion, Tyler Allgeier, Jordan James.
 
-Eight of the 16 were still on the roster in Week 15. All eight were on the owner's do-not-drop list, so the engine wasn't allowed to cut them.
+Eight of the 16 were still on the roster in Week 15. All eight were on the owner's do-not-drop list, so the engine wasn't allowed to cut them. The other two on that list, Achane and Price, were dropped outside the engine after ACL injuries.
 
 ## Five decisions worth reading
 
@@ -49,18 +49,18 @@ Eight of the 16 were still on the roster in Week 15. All eight were on the owner
 
 ## The overrides
 
-Two lineup changes made outside the scheduled runs, and still in place at kickoff, affected the score:
+Twice, a lineup Claude had set was overridden and the change was still in place at kickoff:
 
 | Week | Change | Effect | Game |
 |---|---|---|---|
 | 6 | Moore in for Bernard | -25.7 | Won by 3.6 |
 | 8 | Allen and Rice in, Dowdle and Moore out | +13.4 | Won by 98.3 |
 
-Net effect: **-12.3 points**. The one that helped came in a 98-point win. Claude reversed a third, in Week 9, before kickoff.
+Net effect: **-12.3 points**. The one that helped came in a 98-point win. Claude reversed two others before kickoff: Rice for Bernard earlier in Week 6, and Allen for Price in Week 9. Other unlogged changes, such as putting players back in after a bye, aren't counted here.
 
 ## Every pickup
 
-32 attempted and 26 completed: 15 of 21 waiver claims and all 11 free-agent adds.
+32 logged attempts and 26 completed: 15 of 21 waiver claims and all 11 free-agent adds. Two more claims never reached the log: a duplicate for Pollard, and one canceled the same day.
 
 | Week | Route | In | Out | Claude's reason | Went through? |
 |---|---|---|---|---|---|
@@ -99,12 +99,12 @@ Net effect: **-12.3 points**. The one that helped came in a 98-point win. Claude
 
 ## The research
 
-By my count, the runs recorded 155 player news checks from 45 websites. They led to 21 vetoed pickups and changed the starting lineup in 9 of 42 runs. Claude also kept rejecting old injury stories that search returned as if they were new.
+By my count, the runs recorded 155 player news checks from 45 websites. They led to 21 vetoed pickups and changed the engine's best lineup in 9 of 42 runs. Two in-season runs aren't in these counts. Claude also kept rejecting old injury stories that search returned as if they were new.
 
 ## What broke
 
 - **Missed runs.** Three of 45 weekly reports don't exist. One run hit a usage limit. The other two are unexplained.
-- **A crash halfway through.** The first live test changed the lineup, then crashed before changing it back. After that, every move was logged before it was sent.
+- **A crash halfway through.** The first live test changed the lineup, then crashed before changing it back. After that, the engine logged every move it made before sending it.
 - **Permission blocks.** Safety checks refused moves in Weeks 4 and 13 and left them for a person.
 - **Unlogged moves.** Some moves, including dropping Achane and Price after ACL injuries, are missing from the engine's log. The owner says Claude made them.
 - **A bug that good judgment hid.** Claude kept refusing the quarterback drop, so the code behind it was never fixed.
@@ -123,4 +123,4 @@ Claude did the drafting, research, claims, lineups and reports. The owner set th
 
 ## Limits
 
-This wasn't a controlled experiment. The projections came from the platform, the model changed twice during the season, and there was no human-run team to compare against.
+This wasn't a controlled experiment. The projections came from the platform, the model changed twice during the season, and there was no human-run version of the same team to compare against.

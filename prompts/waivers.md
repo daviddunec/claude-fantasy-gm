@@ -1,6 +1,6 @@
 # Prompt: waivers
 
-> Published from the season's working prompt. Names, IDs, addresses and paths were removed. Steps such as `fetch` and `--apply` used a private connector that is not in this repo.
+> Published from the season's working prompt. Private details and the platform's name were removed, and some file names and wording were changed to match. `fetch`, `smoke`, `--apply`, and the `pending` and `others` data came from a private connector that is not in this repo. Here, run `node engine/gm.js lineup` or `waivers`.
 
 ROUTINE: GM Waivers — Tuesday night, ahead of the Wednesday 11 AM waiver wave.
 

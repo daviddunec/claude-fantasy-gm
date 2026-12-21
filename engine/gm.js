@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Fantasy GM engine: lineup and waiver decisions. No dependencies, Node 18+.
-// This is the decision core Claude used all season. The platform connector is not included:
+// This is the decision core as it stood at the end of the season, after four mid-season fixes. The platform connector is not included:
 // the engine reads a local state.json and writes plans. It never contacts a fantasy platform.
 //   node engine/gm.js lineup [--json]    best lineup for the week
 //   node engine/gm.js waivers [--json]   ranked claims, plus DST/K streams

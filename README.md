@@ -12,7 +12,7 @@ league data -> engine (math) -> Claude (reads the news) -> engine again -> moves
 
 - **Code did the arithmetic.** `engine/gm.js` picks the best lineup and scores free agents against replacement level.
 - **Claude did the reading.** It checked injuries and roles, then wrote multipliers or vetoes into `news.json`, each with a source and date.
-- **A human set the limits.** Players it could never drop, a minimum score for any claim, and no trades sent.
+- **A human set the limits.** A do-not-drop list, a minimum score for claims, a smaller one for defense and kicker swaps, and no trades sent. The engine enforced the list, but two injured players on it were still dropped outside the engine.
 
 | When | Job |
 |---|---|
@@ -36,7 +36,11 @@ npm run waivers
 npm test
 ```
 
-To use your own data, copy `sample/`, edit the three JSON files, and set `GM_HOME` to that folder.
+To use your own data, copy `sample/`, edit the three JSON files, and set `GM_HOME` to that folder:
+
+```bash
+GM_HOME=./my-league npm run waivers
+```
 
 ## What's here
 
@@ -45,11 +49,12 @@ To use your own data, copy `sample/`, edit the three JSON files, and set `GM_HOM
 - `sample/`: a fictional league
 - `REPORT.md`: the season, including what went wrong
 
-**Left out on purpose:** league, team and member names, raw logs, platform data, and the connector to the fantasy platform. Check your platform's terms before automating anything.
+**Left out on purpose:** league, team and member names, raw logs, raw platform data, and the connector to the fantasy platform. Check your platform's terms before automating anything.
 
 ## Known issues
 
-- The engine will offer to drop your starting quarterback when free-agent quarterbacks are plentiful. Claude caught this for three weeks. The code still does it.
-- Replacement level can fall to zero late in the season, which makes every free agent at that position look good.
+- If you roster two quarterbacks and good ones are free agents, the engine may offer to drop your starter. Claude filed one such claim in Week 12 (it failed), then refused the same kind of drop in Weeks 13 to 15. The code still does it.
+- Replacement level falls to zero when too few free agents at a position have a projection. Every free agent there then looks good. If you use your own data, list at least five running backs and five receivers.
+- The watch list overrates kickers and defenses, because they have no replacement level. Claims aren't affected.
 
 Not affiliated with any fantasy platform, the NFL or Anthropic.
